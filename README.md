@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Iván
 
-<!--
-**Ivanv78/Ivanv78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Soy estudiante de último curso del ciclo de grado medio en **Sistemas Microinformáticos y Redes**.
 
-Here are some ideas to get you started:
+💻 Me apasiona el **desarrollo de aplicaciones** y la **creación de videojuegos**. Siempre estoy buscando formas de aprender más, experimentar con código y mejorar mis habilidades.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Actualmente estoy aprendiendo
+
+- instalacion de redes y funcionamiento de las mismas
+- Administración de sistemas operativos (Windows / Linux)
+- Uso de **Git y GitHub** para control de versiones
+
+---
+
+## 🎮 Intereses personales
+
+- Desarrollo de videojuegos indie
+- Interfaces de usuario simples y funcionales
+- Inteligencia artificial en juegos
+- Realidad virtual y tecnologías inmersivas
+  
+---
+
+> *¡Gracias por visitar mi perfil! 🚀*
+
